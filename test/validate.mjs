@@ -116,3 +116,37 @@ test('site HTML credits Asdale Dynamics, LLC', () => {
     assert.ok(/Asdale Dynamics, LLC/.test(text), `${page} missing Asdale Dynamics credit`);
   }
 });
+
+test('each doc has the not-legal-advice disclaimer', () => {
+  for (const rel of ['docs/01-applying.md', 'docs/02-documents.md', 'docs/03-status-appeals.md']) {
+    const text = read(rel);
+    assert.ok(/not legal advice/i.test(text), `${rel} missing not-legal-advice disclaimer`);
+    assert.ok(/education only/i.test(text), `${rel} missing education-only notice`);
+  }
+});
+
+test('each doc includes the SSA phone number', () => {
+  for (const rel of ['docs/01-applying.md', 'docs/02-documents.md', 'docs/03-status-appeals.md']) {
+    const text = read(rel);
+    assert.ok(/1-800-772-1213/.test(text), `${rel} missing SSA phone number`);
+  }
+});
+
+test('documents guide has a printable checklist', () => {
+  const text = read('docs/02-documents.md');
+  assert.ok(/DOCUMENT CHECKLIST/.test(text), 'documents guide missing printable checklist');
+  assert.ok(/☐/.test(text), 'documents guide missing checkbox items');
+});
+
+test('applying guide covers when to apply', () => {
+  const text = read('docs/01-applying.md');
+  assert.ok(/when to apply/i.test(text), 'applying guide missing when-to-apply section');
+  assert.ok(/full retirement age/i.test(text), 'applying guide missing full retirement age');
+});
+
+test('status and appeals guide covers the 60-day deadline', () => {
+  const text = read('docs/03-status-appeals.md');
+  assert.ok(/60 days/.test(text), 'status and appeals guide missing 60-day deadline');
+  assert.ok(/reconsideration/i.test(text), 'status and appeals guide missing reconsideration');
+  assert.ok(/administrative law judge/i.test(text), 'status and appeals guide missing hearing level');
+});

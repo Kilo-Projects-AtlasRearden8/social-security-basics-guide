@@ -1,20 +1,40 @@
 # Social Security Basics
 
-A plain-English beginner manual for people filing for Social Security retirement or disability benefits. Step by step: when to apply, documents needed, how to check claim status, and appeal basics. Includes a printable document checklist. Education only — not legal advice.
+A plain-English, beginner-friendly manual for people filing for Social Security retirement or disability benefits. Step by step: when to apply, what documents you need, how to check your claim status, and the basics of appealing a denial. Includes a printable document checklist you can take with you.
+
+Education only — not legal advice.
 
 Created by **Asdale Dynamics, LLC** (Dylan Asdale, founder — Indiana, formed Oct 2026).
 
+## Who this is for
+
+You don't need to be an expert to file for Social Security. This guide is written for:
+
+* Adults approaching retirement who want to file for retirement benefits
+* Working-age adults applying for Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI)
+* Anyone who has never filed a government claim before and finds the official paperwork confusing
+* People who want to handle their first application themselves instead of waiting on the SSA 1-800 line or paying an advocate
+
+## What you'll learn
+
+* When to apply for retirement benefits (age 62, full retirement age, or waiting to 70)
+* When to apply for disability benefits (SSDI and SSI) and why filing early matters
+* The three ways to apply: online at ssa.gov, by phone, or in person
+* Which documents to gather, with a printable checklist
+* How to check your claim status online instead of waiting on hold
+* The four levels of appeal if your claim is denied, and the 60-day deadline for each
+
 ## What is inside
 
-* `docs/01-applying.md` — When to apply for retirement and disability benefits, and the three ways to file
-* `docs/02-documents.md` — Documents needed plus a printable document checklist
-* `docs/03-status-appeals.md` — How to check claim status and the four levels of appeal
+* `docs/01-applying.md` — When and how to apply for retirement and disability benefits
+* `docs/02-documents.md` — Documents you need, plus a printable document checklist
+* `docs/03-status-appeals.md` — How to check claim status and file an appeal
 * `site/` — Static HTML versions of all three guides, linked together, with a printable checklist
 * `LICENSE` — MIT License, Copyright (c) 2026 Asdale Dynamics, LLC
 
 ## Usage
 
-Read the manual in your browser or directly in Markdown.
+Read the manual in your browser or directly in Markdown. Everything works offline — no internet needed once you have the files.
 
 **Option 1 — open the static site in your browser:**
 
@@ -24,9 +44,6 @@ open site/index.html
 
 # On Linux:
 xdg-open site/index.html
-
-# On macOS:
-open site/index.html
 ```
 
 **Option 2 — serve the site locally and browse it:**
@@ -41,7 +58,7 @@ python3 -m http.server 8000
 **Option 3 — read the Markdown guides directly:**
 
 ```bash
-# View the guides with any Markdown reader, or just open them in a text editor
+# Open any guide in a text editor
 less docs/01-applying.md
 less docs/02-documents.md
 less docs/03-status-appeals.md
@@ -53,15 +70,11 @@ less docs/03-status-appeals.md
 npm test
 ```
 
-All three guides link to each other with working local links (for example, `02-documents.md` links to `01-applying.md` and `03-status-appeals.md`).
+All three guides link to each other with working local links, and the printable checklist appears in both the Markdown and HTML versions.
 
-## Who this is for
+## Style
 
-Adults filing for Social Security retirement benefits, and working-age adults applying for SSDI or SSI, who want a free, beginner-friendly, printable guide before calling the SSA 1-800 line or paying an advocate.
-
-## What this is not
-
-This guide is general education only. It is not legal advice, and it is not a substitute for the Social Security Administration or a qualified representative. Rules change. Confirm current requirements and deadlines at [ssa.gov](https://www.ssa.gov) or by calling 1-800-772-1213 (TTY 1-800-325-0778).
+This guide is written plain-English, step by step, never condescending — "like a friend would" explain it. It is education only, not legal advice. Rules change and your situation may differ, so always confirm current requirements and deadlines at [ssa.gov](https://www.ssa.gov) or by calling 1-800-772-1213 (TTY 1-800-325-0778).
 
 ## Credit
 
