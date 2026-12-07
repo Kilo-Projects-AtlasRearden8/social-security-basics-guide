@@ -1,0 +1,307 @@
+/* Social Security Basics — static site styles */
+/* Created by Asdale Dynamics, LLC */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  background: #0b3d62;
+  color: #ffffff;
+  padding: 32px 0 24px;
+}
+
+.site-header h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.site-header .subtitle {
+  margin: 0 0 12px;
+  font-size: 17px;
+  color: #cfe3f2;
+}
+
+.site-header .credit {
+  margin: 0;
+  font-size: 13px;
+  color: #9ec8de;
+}
+
+.site-nav {
+  background: #f4f7fa;
+  border-bottom: 1px solid #d7e2ec;
+}
+
+.site-nav .wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 0;
+}
+
+.site-nav a {
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #0b3d62;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.site-nav a:hover {
+  background: #e4eef7;
+}
+
+.site-nav a.active {
+  background: #0b3d62;
+  color: #ffffff;
+}
+
+main {
+  padding: 32px 0;
+}
+
+.page {
+  padding-top: 24px;
+}
+
+h1 {
+  font-size: 26px;
+  margin: 0 0 12px;
+  color: #0b3d62;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 24px 0 10px;
+  color: #0b3d62;
+  border-bottom: 1px solid #e4eef7;
+  padding-bottom: 6px;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 20px 0 8px;
+  color: #1f2937;
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+ul, ol {
+  margin: 8px 0 16px;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: #0b3d62;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #082f4d;
+}
+
+.button {
+  display: inline-block;
+  background: #0b3d62;
+  color: #ffffff;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin: 0 8px 12px 0;
+}
+
+.button:hover {
+  background: #082f4d;
+}
+
+.button-outline {
+  background: transparent;
+  color: #0b3d62;
+  border: 1px solid #0b3d62;
+}
+
+.button-outline:hover {
+  background: #e4eef7;
+}
+
+.button-group {
+  margin: 16px 0;
+}
+
+.callout {
+  background: #fbf7e8;
+  border-left: 4px solid #c9a227;
+  padding: 12px 16px;
+  margin: 24px 0;
+  font-size: 14px;
+  border-radius: 0 6px 6px 0;
+}
+
+.callout strong {
+  color: #7a5c00;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.card {
+  flex: 1 1 220px;
+  border: 1px solid #d7e2ec;
+  border-radius: 8px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.card h3 {
+  margin-top: 0;
+  border: none;
+  padding-bottom: 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #374151;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0b3d62;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+.disclaimer {
+  font-size: 13px;
+  background: #f4f7fa;
+  border-left: 4px solid #0b3d62;
+  padding: 10px 14px;
+  margin: 0 0 16px;
+  border-radius: 0 6px 6px 0;
+}
+
+.credit {
+  font-size: 12px;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  padding: 6px 0;
+  border-bottom: 1px solid #e4eef7;
+}
+
+.checklist li:last-child {
+  border-bottom: none;
+}
+
+dl {
+  margin: 0 0 16px;
+  padding-left: 0;
+}
+
+dt {
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+dd {
+  margin: 4px 0 8px 18px;
+}
+
+.print-checklist {
+  background: #fafafa;
+  border: 1px solid #dddede;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 20px 0;
+}
+
+.checklist-text {
+  background: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow: auto;
+}
+
+.nav-links {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #e4eef7;
+  font-size: 14px;
+}
+
+.page-footer {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #e4eef7;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.site-footer {
+  background: #f4f7fa;
+  border-top: 1px solid #d7e2ec;
+  padding: 20px 0;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.site-footer a {
+  color: #0b3d62;
+}
+
+@media (max-width: 480px) {
+  .site-header h1 {
+    font-size: 26px;
+  }
+  .button {
+    display: block;
+    text-align: center;
+    margin: 0 0 10px;
+  }
+}

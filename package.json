@@ -1,0 +1,9 @@
+{
+  "name": "social-security-basics-guide",
+  "version": "1.0.0",
+  "description": "Plain-English beginner manual for filing Social Security retirement and disability benefits, by Asdale Dynamics, LLC",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
